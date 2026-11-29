@@ -1,6 +1,6 @@
 cask "ombro" do
-  version "0.6.0"
-  sha256 "53ad26b227ab62e1833d4465dc9dfef22c76b71c9dcaf2adb41f4f1ea6aab3fc"
+  version "0.6.1"
+  sha256 "37e0c09238b9906543e3fcbb2797bf2a1130f6b35c37461e5cd390c1b3ba0c66"
 
   url "https://github.com/mrkrsl/ombro/releases/download/v#{version}/Ombro_#{version}_arm64.dmg",
       verified: "github.com/mrkrsl/ombro/"
