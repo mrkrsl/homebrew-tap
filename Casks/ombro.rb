@@ -5,7 +5,7 @@ cask "ombro" do
   url "https://github.com/mrkrsl/ombro/releases/download/v#{version}/Ombro_#{version}_arm64.dmg",
       verified: "github.com/mrkrsl/ombro/"
   name "Ombro"
-  desc "Crew of AI agents, briefed by you and working in the background"
+  desc "AI agents that follow your lead and do your work and life admin"
   homepage "https://ombro.app/"
 
   livecheck do

@@ -1,7 +1,7 @@
 # mrkrsl's Homebrew tap
 
-[Ombro](https://ombro.app/) is a crew of AI agents, briefed by you and working
-in the background. This tap installs its desktop app on macOS (Apple silicon):
+[Ombro](https://ombro.app/) is the shadow you, a crew of AI agents that follows
+your lead and does your work and life admin. This tap installs its desktop app on macOS (Apple silicon):
 
 ```bash
 brew install mrkrsl/tap/ombro
